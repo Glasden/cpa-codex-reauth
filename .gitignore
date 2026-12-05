@@ -1,0 +1,25 @@
+# Build outputs & binaries
+dist/
+*.so
+*.dylib
+*.dll
+*.h
+
+# Runtime secrets & state
+*.token
+*-state.json
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
