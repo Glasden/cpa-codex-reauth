@@ -23,3 +23,15 @@ CLIProxyAPI (CPA) 插件：基于 [boji1334/reauth-web](https://github.com/boji1
 构建产物：
 - Docker 镜像：`cpa-reauth-worker:0.1.2`（仅监听 `127.0.0.1:18319`）
 - CPA 动态库插件：`dist/cpa-codex-reauth-v0.1.2.so`（基于 `golang:1.22-bookworm` 构建，与 CPA Debian 12 容器 glibc 2.36 一致）
+
+> 默认构建与部署脚本面向 `linux/arm64`；`amd64` 环境按需调整 `build.sh` 中的编译环境变量与 `deploy.sh` 中的插件目录即可。代理地址可通过 `REAUTH_PROXY` 环境变量或插件面板配置。
+
+## 致谢
+
+- 感谢 **[LINUX DO](https://linux.do)** 社区——秉持「真诚、友善、团结、专业，共建你我引以为荣之社区」的理念，让技术分享与交流互助成为日常，也是本项目诞生与开源的初衷。
+- 感谢 **[boji1334/reauth-web](https://github.com/boji1334/reauth-web)** 提供协议重登核心实现（`worker/vendor/lib/` 复用自该项目，遵循原 MIT 协议）。
+- 感谢 **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** 提供灵活的插件机制与 Host ABI 支持。
+
+## 开源协议
+
+本项目基于 [MIT License](./LICENSE) 开源；`worker/vendor/lib/` 目录保留上游 [reauth-web MIT License](./worker/vendor/LICENSE)。
